@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+pyautogui
+numpy
+pygame
+SpeechRecognition
+edge-tts
+pywhatkit
+PyAudio
